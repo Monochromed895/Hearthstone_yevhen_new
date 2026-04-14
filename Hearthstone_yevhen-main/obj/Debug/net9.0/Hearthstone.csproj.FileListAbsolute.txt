@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.AssemblyInfo.cs
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Hearthstone_yevhen-main\bin\Debug\net9.0\Hearthstone.exe
+C:\Users\user\Desktop\Hearthstone_yevhen-main\bin\Debug\net9.0\Hearthstone.deps.json
+C:\Users\user\Desktop\Hearthstone_yevhen-main\bin\Debug\net9.0\Hearthstone.runtimeconfig.json
+C:\Users\user\Desktop\Hearthstone_yevhen-main\bin\Debug\net9.0\Hearthstone.dll
+C:\Users\user\Desktop\Hearthstone_yevhen-main\bin\Debug\net9.0\Hearthstone.pdb
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.dll
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\refint\Hearthstone.dll
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.pdb
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\Hearthstone.genruntimeconfig.cache
+C:\Users\user\Desktop\Hearthstone_yevhen-main\obj\Debug\net9.0\ref\Hearthstone.dll

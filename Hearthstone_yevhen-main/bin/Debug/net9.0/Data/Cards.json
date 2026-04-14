@@ -1,0 +1,39 @@
+﻿[
+
+  { "name": "Healer", "power": 1, "health": 5 },
+
+  { "name": "Barbarian", "power": 5, "health": 3 },
+
+  { "name": "Warrior", "power": 4, "health": 4 },
+
+  { "name": "Witcher", "power": 4, "health": 2 },
+
+  { "name": "Explosion", "power": 8, "health": 1 },
+
+  { "name": "Lightning", "power": 6, "health": 1 },
+
+  { "name": "Phantom", "power": 3, "health": 2 },
+
+  { "name": "Familiar", "power": 1, "health": 1 },
+
+  { "name": "Knight", "power": 4, "health": 5 },
+
+  { "name": "Archer", "power": 3, "health": 2 },
+
+  { "name": "Paladin", "power": 5, "health": 6 },
+
+  { "name": "Necromancer", "power": 4, "health": 4 },
+
+  { "name": "Goblin", "power": 2, "health": 2 },
+
+  { "name": "Orc", "power": 3, "health": 4 },
+
+  { "name": "Dragon", "power": 7, "health": 7 },
+
+  { "name": "Assassin", "power": 5, "health": 2 },
+
+  { "name": "Priest", "power": 2, "health": 4 },
+
+  { "name": "Golem", "power": 6, "health": 8 }
+
+]
